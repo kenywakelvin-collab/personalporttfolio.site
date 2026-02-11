@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', () => {
-  fetch('/api/profile')
+  fetch('personal.json')
     .then(res => res.json())
     .then(data => {
       if (data.error) {
