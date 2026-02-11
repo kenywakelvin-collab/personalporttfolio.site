@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Skills
       const skillsGrid = document.getElementById('skills-list');
-      [...data.skills.technical, ...data.skills.soft].forEach(skill => {
+      [...data.skills.technical, ...data.skills.soft, ...data.skills.tools].forEach(skill => {
         const span = document.createElement('div');
         span.className = 'skill-item';
         span.textContent = skill;
@@ -49,7 +49,10 @@ document.addEventListener('DOMContentLoaded', () => {
         certList.appendChild(li);
       });
     })
-    .catch(err => console.error('Fetch error:', err));
+    .catch(err => {
+      console.error('Fetch error:', err);
+      document.getElementById('summary').textContent = 'Unable to load profile data. Please ensure the server is running.';
+    });
 
   // Contact form
   const form = document.getElementById('contact-form');
