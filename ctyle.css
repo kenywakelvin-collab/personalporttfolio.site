@@ -1,0 +1,141 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.6;
+  color: #222;
+  /* animated gradient background */
+  background: linear-gradient(270deg, #1e3a8a, #3b82f6, #7c3aed, #ff6b6b);
+  background-size: 800% 800%;
+  animation: gradientShift 12s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+ 50% { background-position: 100% 50%; }
+ 100% { background-position: 0% 50%; }
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  body { animation: none; background-size: auto; }
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+header {
+  background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+  color: white;
+  text-align: center;
+  padding: 5rem 1rem 4rem;
+}
+
+header h1 {
+  font-size: 3.2rem;
+  margin-bottom: 0.5rem;
+}
+
+header p#title {
+  font-size: 1.4rem;
+  opacity: 0.95;
+  margin-bottom: 1.2rem;
+}
+
+.contact-info {
+  font-size: 1.1rem;
+}
+
+.contact-info a {
+  color: white;
+  text-decoration: none;
+}
+
+main {
+  padding: 4rem 0 6rem;
+}
+
+section {
+  margin-bottom: 4rem;
+}
+
+h2 {
+  font-size: 2.1rem;
+  color: #1e40af;
+  margin-bottom: 1.5rem;
+  position: relative;
+  display: inline-block;
+}
+
+h2::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 60px;
+  height: 4px;
+  background: #3b82f6;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.2rem;
+}
+
+.skill-item {
+  background: white;
+  padding: 1.3rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  text-align: center;
+  font-weight: 500;
+}
+
+form {
+  display: grid;
+  gap: 1.2rem;
+  max-width: 600px;
+}
+
+input, textarea {
+  padding: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+button {
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+footer {
+  text-align: center;
+  padding: 2.5rem 1rem;
+  background: #111827;
+  color: #9ca3af;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 600px) {
+  header h1 { font-size: 2.6rem; }
+  h2 { font-size: 1.8rem; }
+}

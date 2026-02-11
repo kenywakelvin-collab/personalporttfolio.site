@@ -1,0 +1,37 @@
+{
+  "name": "Bonventure Maera",
+  "title": "ICT Professional & Aspiring Software Engineer",
+  "location": "Naivasha, Nakuru County, Kenya",
+  "phone": "+254 728 690 893",
+  "email": "Bonymaers@gmail.com",
+  "summary": "A motivated ICT professional with a strong foundation in information and communication technology. Skilled in software engineering and eager to apply technical expertise in dynamic environments. Committed to leveraging knowledge in ICT to drive innovation and efficiency in organizational settings.",
+  "education": [
+    {
+      "degree": "Bachelor of Science in Information and Communication Technology",
+      "school": "Jaramogi Oginga Odinga University of Science and Technology, Siaya County",
+      "year": "2023",
+      "details": "Relevant coursework: Software Development, Graphic Design, Video Editing, Website Development"
+    },
+    {
+      "degree": "Secondary School Certificate",
+      "school": "Mirera High School",
+      "year": "2019"
+    },
+    {
+      "degree": "Primary School Certificate",
+      "school": "Hilltop Academy",
+      "year": "2015"
+    }
+  ],
+  "skills": {
+    "technical": ["Software Engineering", "JavaScript", "Java", "Web Development", "Graphic Design", "Video Editing", "Database Management (basics)"],
+    "soft": ["Problem-solving", "Analytical Thinking", "Teamwork"],
+    "tools": ["VS Code", "Git", "Common ICT tools"]
+  },
+  "experience": [
+    "Volunteering experience in various organizations – gained practical exposure to team environments and real-world ICT tasks"
+  ],
+  "certifications": [
+    "Certificate in Software Engineering – MINDLUSTER"
+  ]
+}
